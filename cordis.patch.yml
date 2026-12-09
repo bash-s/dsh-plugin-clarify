@@ -1,0 +1,63 @@
+# Bundle patch for dsh-plugin-clarify.
+#
+# The package declares this file through `dsh.bundle.patch` in package.json, so
+# selecting the bundle in DSH Plugin Manager inserts the row below. The row id
+# is what you target when you want to override this plugin's config from the
+# profile patch layer (`~/.dsh/profiles/<profile>/cordis.patch.yml`):
+#
+# - id: clarify
+#   name: dsh-plugin-clarify
+#   config:
+#     gate:
+#       mode: ask
+#
+- insert:
+    - id: clarify
+      name: dsh-plugin-clarify
+      config:
+        # Whether the clarification protocol, the intent gate, and the
+        # durable-action gate are active. `false` keeps the plugin installed
+        # but inert.
+        enabled: true
+        prompt:
+          # Prepend the clarification protocol to the system prompt.
+          enabled: true
+          # None of the default protocol text is written for this profile, so
+          # this prefix exists to make the protocol yours. Leave it empty.
+          prefix: ''
+        gate:
+          # `deny`: refuse the operation once and tell the model how to declare
+          # intent. `ask`: pause for one approval instead. `off`: no gate.
+          mode: deny
+          # Built-in irreversible-operation categories. Valid values:
+          # delete, publish, destructive, privilege, all.
+          defaults:
+            - delete
+            - publish
+            - destructive
+          # Extra rules on top of the defaults. A rule matches when the tool
+          # name is equal to `tool` and, when `pattern` is present, the regular
+          # expression matches the JSON-encoded tool arguments.
+          rules: []
+          # Applies to every rule, including the built-ins.
+          exemptTools:
+            - record_task_intent
+            - ask_user_question
+        memory:
+          # Remember task intents and answered questions across sessions so
+          # the same ambiguity is resolved by precedent instead of a second
+          # question.
+          enabled: true
+          # Defaults to `<DSH_HOME>/plugin-data/dsh-plugin-clarify/memory.json`.
+          path: ''
+          maxRecords: 200
+        questions:
+          # Append "last time you chose X" to a question whose wording is close
+          # to one the user already answered.
+          memoryHints: true
+          # Rewrite the reason on gated approvals to include the declared
+          # intent, assumptions, and the matching irreversible rule.
+          approvalContext: true
+          # Language of generated questions, denials, and approval reasons.
+          # Valid values: en, zh. Defaults to en.
+          # locale: zh

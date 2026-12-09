@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <!-- Text-free illustration: a clarification card with labeled options beside the gate that holds an irreversible call. -->
+  <rect width="640" height="300" fill="#F5F2EC"/>
+
+  <!-- Left card: labeled options instead of an open question -->
+  <rect x="32" y="40" width="272" height="220" rx="16" fill="#FFFFFF" stroke="#E3DED4" stroke-width="2"/>
+  <path d="M56 66h140" stroke="#2F3B3A" stroke-width="6" stroke-linecap="round"/>
+  <path d="M56 84h196M56 98h152" stroke="#B9B2A6" stroke-width="4" stroke-linecap="round"/>
+  <g>
+    <rect x="56" y="118" width="224" height="36" rx="10" fill="#EAF4F1" stroke="#3D9B90" stroke-width="2"/>
+    <path d="M68 136l4 4 8-9" stroke="#3D9B90" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M92 130h128M92 142h88" stroke="#3D9B90" stroke-width="3.4" stroke-linecap="round" opacity="0.55"/>
+    <circle cx="262" cy="136" r="6" fill="#3D9B90"/>
+  </g>
+  <g>
+    <rect x="56" y="164" width="224" height="36" rx="10" fill="#F7F5F1" stroke="#E3DED4" stroke-width="2"/>
+    <path d="M92 176h116M92 188h72" stroke="#B9B2A6" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="262" cy="182" r="6" fill="#DCD6CA"/>
+  </g>
+  <g>
+    <rect x="56" y="210" width="224" height="36" rx="10" fill="#F7F5F1" stroke="#E3DED4" stroke-width="2"/>
+    <path d="M92 222h102M92 234h96" stroke="#B9B2A6" stroke-width="3.4" stroke-linecap="round"/>
+    <circle cx="262" cy="228" r="6" fill="#DCD6CA"/>
+  </g>
+
+  <!-- Arrow: the chosen reading authorizes the action -->
+  <path d="M318 150h44" stroke="#C9A15B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M356 143l10 7-10 7" fill="none" stroke="#C9A15B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right card: the gate holds an irreversible call -->
+  <rect x="376" y="40" width="232" height="220" rx="16" fill="#FFFFFF" stroke="#E3DED4" stroke-width="2"/>
+  <path d="M492 66l30 52h-60l30-52z" fill="#FBEFE0" stroke="#E0A458" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M492 82v16" stroke="#C98A3F" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="492" cy="107" r="2.6" fill="#C98A3F"/>
+  <path d="M400 144h184M400 162h184M400 180h132" stroke="#B9B2A6" stroke-width="4" stroke-linecap="round"/>
+  <rect x="400" y="204" width="184" height="36" rx="10" fill="#EAF4F1" stroke="#3D9B90" stroke-width="2"/>
+  <path d="M414 222l5 5 9-10" stroke="#3D9B90" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M442 216h118M442 228h74" stroke="#3D9B90" stroke-width="3.4" stroke-linecap="round" opacity="0.55"/>
+</svg>

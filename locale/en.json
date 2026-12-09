@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clarify gate",
+    "description": "Makes the agent declare what it understood before irreversible actions, turns ambiguity into labeled choices instead of open questions, and remembers how earlier clarifications were resolved. Adds the record_task_intent tool and a clarification protocol section; blocks matching delete, publish, and destructive tool calls until the current instruction has a declared intent.",
+    "detail": "docs/DETAIL.md"
+  }
+}
